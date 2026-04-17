@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 300px;
+            width: 100%;
+            border: 2px solid;
+        }
+        #box{
+            height: 250px;
+            width: 250px;
+            background-color: green;
+            position: relative;
+
+            animation-name: indore;
+            animation-duration: 7s;
+
+             /* animation-name: debugshala; */
+            /* animation-duration: 2s; */
+
+            /* animation-delay: 3s; */
+
+            /* animation-iteration-count: 5; */
+             /* animation-iteration-count: infinite; */
+
+             /* animation-timing-function: ease-in; */
+            /* animation-timing-function: ease-out; */
+            /* animation-timing-function: ease-in-out; */
+
+            /* animation-direction: alternate; */
+            /* animation-direction: reverse; */
+            /* animation-direction: alternate-reverse; */
+
+        }
+        /* @keyframes debugshala{
+            from{
+               width: 250px;
+            }
+            to{
+                width: 1000px;
+            }
+        } */
+        @keyframes indore{
+            0%{
+                top: 0px;
+                left: 0px;
+            }
+            25%{
+                top: 250px;
+                left: 0px;
+            }
+            50%{
+                top: 250px;
+                left: 250px;
+            }
+            75%{
+                background-color: orchid;
+                top: 0px;
+                left: 250px;
+            }
+            100%{
+                top: 0px;
+                left: 0px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="box">BOX</div>
+    </div>
+</body>
+</html>

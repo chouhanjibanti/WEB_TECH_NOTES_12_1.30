@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+        h1::first-letter{
+            color: red;
+        }
+        p::first-line{
+            color: green;
+        }
+        div::before{
+            content:  url('./images/virat.jfif');
+        }
+        div::after{
+            content:  url('./images/virat.jfif');
+        }
+        ol li::marker{
+            content: '😂';
+        }
+        ol li+li::marker{
+            content: '🤣';
+        }
+          ol li+li+li::marker{
+            content: '❤';
+        }
+
+        h2::selection{
+            background-color: green;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>Debugshala</h1>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae,
+      exercitationem qui recusandae velit dolorem incidunt odio ex nisi dicta
+      sed minima vel veritatis nobis delectus, perferendis, ut sunt enim illo?
+      Excepturi aliquam optio voluptatibus at veniam ipsam aliquid nam,
+      voluptates itaque repudiandae alias eaque fuga incidunt, rem eius,
+      laboriosam obcaecati corporis vero earum nobis magni? Alias distinctio
+      quod iusto porro quibusdam veritatis voluptates sint reiciendis dolorem.
+      Ad obcaecati enim, odit ipsam magnam voluptate veritatis, facere minus
+      officia cumque aperiam, possimus sit cupiditate animi. Qui voluptatum
+      repudiandae velit illum facere ad temporibus enim quo error, sit sed
+      saepe. Tempora, ducimus possimus!
+    </p>
+
+    <div>Debug</div>
+
+    <ol>
+      <li>item1</li>
+      <li>item2</li>
+      <li>item3</li>
+    </ol>
+
+    <h2>
+      Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dicta autem
+      culpa, maxime repudiandae delectus dolore cumque facere odio voluptate
+      nihil assumenda veniam, alias voluptatem architecto, doloribus placeat id
+      soluta ad illum perferendis eum necessitatibus. Aut accusantium quidem
+      eligendi perferendis, optio nulla culpa ad sapiente, quis sequi
+      aspernatur, necessitatibus quia? Sapiente sed quo in ratione vitae
+      delectus officiis, ullam nam maxime, nulla nostrum reprehenderit nobis eum
+      consectetur aspernatur eius, cumque incidunt autem quos repellat
+      doloremque optio! Animi repellendus hic optio, non magnam aliquam
+      necessitatibus officia a tempore repudiandae ducimus consequatur eum at,
+      quod velit commodi ad cumque soluta ullam totam quidem.
+    </h2>
+  </body>
+</html>

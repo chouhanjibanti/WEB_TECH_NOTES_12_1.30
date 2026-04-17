@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            padding: 20px;
+        }
+
+        @media screen {
+            body::before{
+                content: "This is visible on screen";
+                display: block;
+                font-weight: bold;
+            }
+        }
+
+        @media print {
+            body{
+                background-color: white;
+                color: black;
+            }
+            body::before{
+                content: "display only on the print format";
+                display: block;
+                font-weight: bold;
+            }
+        }
+
+        /* @media (min-width :300px){
+            body{
+                background-color: lightgreen;
+            }
+        }
+         @media (max-width :200px){
+            body{
+                background-color: rgb(169, 144, 238);
+            }
+        }
+        @media(orientation: landscape){
+            body{
+                background-color: yellow;
+            }
+        }
+          @media(orientation: portrait){
+            body{
+                background-color: red;
+            }
+        } */
+
+      
+    </style>
+</head>
+<body>
+    <h1>Reponsive media query example</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt voluptates quia nihil nemo, est assumenda.</p>
+</body>
+</html>

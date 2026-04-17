@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* a:link{
+            background-color: red;
+            border: 1px solid;
+        }
+        a:active{
+            color: yellow;
+            background-color: peru;
+        } */
+         /* a:visited{
+            color: green;
+         } */
+
+          input[type="checkbox"]:checked{
+            accent-color: red;
+            height: 100px;
+            width: 100px;
+          }
+
+          input[type="radio"]:checked{
+            accent-color: red;
+            height: 100px;
+            width: 100px;
+          }
+
+          textarea:focus{
+            color: red;
+            background-color: green;
+            height: 200px;
+            width: 200px;
+          }
+
+           button:hover{
+            background-color: orange;
+            transition-duration: 7s;
+           }
+
+    </style>
+</head>
+<body>
+    <a href="http://www.youtube.com" target="_blank">Click for youtube</a> <br>
+
+    <label for="hob" >Checkbox :</label>
+    <input type="checkbox" name="hob">Playing
+    <input type="checkbox" name="hob">Dancing
+    <input type="checkbox" name="hob">Singing <br><br>
+
+    <label for="gen" >Gender :</label>
+    <input type="radio" name="gen">Male
+    <input type="radio" name="gen">Female
+    <input type="radio" name="gen">Other <br><br>
+
+    Address:<textarea name="" id=""></textarea> <br> <br>
+
+    <button>Submit</button>
+</body>
+</html>
